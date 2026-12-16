@@ -93,3 +93,6 @@ flowchart TD
 ## 더 보기
 - [설치 안내서](guide/README.md)
 - [처음 30분 실습](guide/ONBOARDING.md)
+
+## 라이선스
+[MIT](LICENSE). 자유롭게 쓰고 고치고 나눌 수 있습니다. 저작권 표시와 라이선스 문구는 남겨 주세요.
