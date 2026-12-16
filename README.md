@@ -73,6 +73,8 @@ flowchart TD
 |---|---|---|---|
 | 1 | [`project-brain`](guide/skills/project-brain/SKILL.md) | 브레인 만들기, 자료 정리, 점검, 모델 나누기 | Claude Code |
 | 2 | [`handoff`](guide/skills/handoff/SKILL.md) | 계정을 바꾸기 전후에 작업 이어 주기 | git, GitHub 저장소 |
+| 선택 | [`onboarding`](guide/skills/onboarding/SKILL.md) | 처음 쓰는 사람을 위한 실습 | Claude Code |
+| 선택 | [`weekly-tools`](guide/skills/weekly-tools/SKILL.md) | 새 스킬 목록 매주 모으기 | 파이썬 |
 
 ## 모델 역할
 
@@ -91,11 +93,11 @@ flowchart TD
 - 새로 찾고 싶으면 "스킬 다시 찾아 줘"라고 요청합니다.
 
 ## 매주 새 스킬 모으기 (선택)
-온보딩에서 설정할지 묻습니다. 나중에 말로 켜고 끌 수도 있습니다.
+온보딩에서 설정할지 묻습니다. 나중에 말로 켜고 끌 수도 있습니다. 요일과 시간은 정할 수 있고, 기본은 월요일 10시입니다.
 
 | 하고 싶은 것 | 입력 |
 |---|---|
-| 매주 월요일 10시에 자동으로 모으기 | "매주 월요일에 자동으로 모아 줘" |
+| 매주 정한 시간에 자동으로 모으기 | "매주 일요일 밤 10시에 모아 줘" |
 | 쓸 만한 것 고르기 | "이번 주 정리해 줘" |
 | 끄기 | "자동 수집 꺼 줘" |
 

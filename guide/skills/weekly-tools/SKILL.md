@@ -17,7 +17,7 @@ description: GitHub에서 Claude 스킬·플러그인 목록을 모아 쓸 만�
 - 자동으로 설치하지 않는다. 내용을 읽고 무엇을 실행하는지 알린 뒤 사용자가 정한다.
 
 ## 매주 자동 실행 (원할 때만)
-등록할 내용을 먼저 보여 주고 동의를 받는다. 시간은 월요일 10시가 기본이다. 등록한 뒤 한 번 실행해 결과 파일이 생기는지 확인한다.
+등록할 내용을 먼저 보여 주고 동의를 받는다. 시간은 월요일 10시가 기본이고, 사용자가 원하는 요일과 시간이 있으면 그것으로 바꿔 등록한다(launchd의 `Weekday`는 일요일이 0, `schtasks`는 `/D SUN` 같은 형식). 등록한 뒤 한 번 실행해 결과 파일이 생기는지 확인한다.
 - macOS: `~/Library/LaunchAgents/local.annex.weekly.plist`를 만들고 `launchctl load`로 등록한다. 실행 명령은 `/usr/bin/python3 -I`와 `fetch.py`의 전체 경로다. 끌 때는 `launchctl unload` 뒤 파일을 지운다. 잠들어 있었다면 깨어난 뒤 실행되고, 꺼져 있었다면 그 주는 건너뛴다.
 - Windows: `schtasks /Create /SC WEEKLY /D MON /ST 10:00 /TN AnnexWeekly /TR "py \"%USERPROFILE%\Annex\tools\fetch.py\""`를 명령 프롬프트에서 실행한다. 끌 때는 `schtasks /Delete /TN AnnexWeekly`. 그 시간에 컴퓨터가 꺼져 있으면 건너뛸 수 있다.
 - 자동 실행은 목록을 모으기만 한다. 고르고 설명하는 것은 "이번 주 정리해 줘"라고 할 때 한다.
