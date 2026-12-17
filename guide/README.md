@@ -26,42 +26,32 @@ Claude Code를 처음 사용하는 사람을 위한 안내서입니다.
 | 저장소 | GitHub에서 프로젝트를 보관하는 공간입니다. |
 
 ## 2. 설치
-macOS와 Windows는 대부분 같습니다. 다른 부분만 나눠 적었습니다.
+macOS 기준입니다.
 
 ### 준비물
-- macOS 13 이상 또는 Windows 10(1809) 이상
+- macOS 13 이상
 - Claude 유료 요금제
 - GitHub 계정
-- git. Windows는 [Git for Windows](https://git-scm.com/download/win)를 설치합니다.
+- git. 터미널에서 `git --version`으로 확인합니다.
 
-### 운영체제별 차이
-| 구분 | macOS | Windows |
-|---|---|---|
-| 명령을 입력하는 곳 | 터미널 | PowerShell |
-| 개인 설정 폴더 | `~/.claude` | `C:\Users\내이름\.claude` |
-| 글에 나오는 `~` | 내 홈 폴더 | `C:\Users\내이름` |
+개인 설정 폴더는 `~/.claude`입니다. 글에 나오는 `~`는 내 홈 폴더입니다.
 
 ### 2-1. Claude Code
-macOS는 터미널에 다음 명령을 입력합니다.
+터미널에 다음 명령을 입력합니다.
 ```bash
 curl -fsSL https://claude.ai/install.sh | bash
 ```
-Windows는 PowerShell에 다음 명령을 입력합니다. 관리자 권한은 필요 없습니다.
-```powershell
-irm https://claude.ai/install.ps1 | iex
-```
-새 창을 연 뒤 다음 명령은 둘 다 같습니다.
+새 창을 연 뒤 다음을 입력합니다.
 ```bash
 claude --version   # 버전이 나오면 설치 성공
 claude             # 처음 한 번 로그인
 ```
-Windows에서 `claude`를 찾지 못한다고 나오면 설치 폴더(`C:\Users\내이름\.local\bin`)가 PATH에 있는지 확인합니다.
 
 ### 2-2. GitHub 연결
 [GitHub CLI](https://cli.github.com)를 설치한 뒤 `gh auth login`을 실행합니다.
 
 ### 2-3. 스킬
-Claude Code 안에서 다음 두 줄을 한 줄씩 입력합니다. macOS와 Windows가 같습니다.
+Claude Code 안에서 다음 두 줄을 한 줄씩 입력합니다.
 ```
 /plugin marketplace add mummoops/annex-kit
 /plugin install annex@annex
@@ -86,7 +76,6 @@ Claude Code 안에서 다음 두 줄을 한 줄씩 입력합니다. macOS와 Win
 - [ ] GitHub 저장소가 비공개입니다.
 
 ### 자주 하는 실수
-- Windows에서 `irm`을 찾을 수 없다고 나오면 CMD에서 연 것입니다. PowerShell을 엽니다.
 - 프로젝트 폴더가 아닌 곳에서 실행하면 `CLAUDE.md`의 규칙이 적용되지 않습니다.
 - 비밀번호나 개인정보가 든 파일을 올리면 지워도 기록에 남습니다.
 
