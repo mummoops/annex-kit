@@ -185,7 +185,7 @@ def folder_facts(cwd):
         days = int((time.time() - mtime) / 86400)
         if days <= HANDOFF_FRESH_DAYS and not seen("handoff:%s:%d" % (cwd, int(mtime))):
             out.append("이 폴더에 HANDOFF.md가 있어요(%d일 전). 답 끝에 한 줄로 '이 폴더에 인수인계 파일(HANDOFF.md)이 있어요. "
-                       "이어서 하려면 /handoff 이어받기라고 하세요'라고 알리세요. 이번 대화에서 한 번만 말합니다." % days)
+                       "이어서 하려면 인수인계 이어받기라고 하세요'라고 알리세요. 이번 대화에서 한 번만 말합니다." % days)
     if not out and any(os.path.exists(os.path.join(cwd, n)) for n in PROJECT_FILES):  # 이어받기 안내가 있으면 두뇌 제안은 다음으로
         linked = False
         try:

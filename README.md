@@ -13,14 +13,16 @@ Claude Code용 플러그인입니다. 프로젝트별 지식 관리, 설정 적�
 ```
 
 ## 스킬
-| 스킬 | 제안하는 상황 | 직접 부르는 말 |
-|---|---|---|
-| [`setup`](guide/skills/setup/SKILL.md) | 설치 직후, 2주마다(모델·버전 점검) | "설정 시작", "모델 점검해 줘" |
-| [`brain`](guide/skills/brain/SKILL.md) | 새 프로젝트를 시작할 때 | "프로젝트 시작" |
-| [`handoff`](guide/skills/handoff/SKILL.md) | 마무리할 때, 대화가 길어질 때, 계정·컴퓨터를 바꿀 때 | `/handoff` |
-| [`unstick`](guide/skills/unstick/SKILL.md) | 막혔을 때 | 막힘 알림이 호출합니다. |
-| [`onboarding`](guide/skills/onboarding/SKILL.md) | 처음 쓸 때 | "온보딩 시작" |
-| [`weekly`](guide/skills/weekly/SKILL.md) | 도구를 찾을 때, 새 모델 이야기가 나올 때 | "이번 주 정리해 줘" |
+스킬 이름이나 부르는 말을 알 필요가 없습니다. 상황에 맞으면 Claude가 먼저 한 줄로 제안하고, 실행은 사용자가 허락한 뒤에 합니다. 하고 싶은 일을 말로 직접 해도 됩니다.
+
+| 스킬 | 제안하는 상황 |
+|---|---|
+| [`setup`](guide/skills/setup/SKILL.md) | 설치 직후, 2주마다(모델·버전 점검) |
+| [`brain`](guide/skills/brain/SKILL.md) | 새 프로젝트를 시작할 때 |
+| [`handoff`](guide/skills/handoff/SKILL.md) | 마무리할 때, 대화가 길어질 때, 계정·컴퓨터를 바꿀 때 |
+| [`unstick`](guide/skills/unstick/SKILL.md) | 막혔을 때 |
+| [`onboarding`](guide/skills/onboarding/SKILL.md) | 처음 쓸 때 |
+| [`weekly`](guide/skills/weekly/SKILL.md) | 도구를 찾을 때, 새 모델 이야기가 나올 때 |
 
 - `setup`: 모델 나눠 쓰기, 먼저 제안하는 규칙, GitHub·휴대폰·계정 나누기, 상황 알림을 항목별로 확인받고 적용합니다.
 - `brain`: 프로젝트마다 위키(`raw/` 원본, `wiki/` 정리본)를 만들고 자료를 정리·점검합니다.
