@@ -1,6 +1,6 @@
 # Annex
 
-Claude Code용 플러그인입니다. 프로젝트별 지식 관리, 설정 적용, 작업 인수인계, 막힘 대응을 제공합니다.
+Claude Code용 플러그인입니다. 프로젝트 자료 정리, 설정 적용, 작업 인수인계, 막혔을 때의 도움을 제공합니다.
 
 사용자가 스킬 이름을 부르지 않아도, 상황에 맞으면 Claude가 먼저 한 줄로 제안합니다. 실행은 사용자가 허락한 뒤에 합니다.
 
@@ -13,13 +13,11 @@ Claude Code용 플러그인입니다. 프로젝트별 지식 관리, 설정 적�
 ```
 
 ## 스킬
-스킬 이름이나 부르는 말을 알 필요가 없습니다. 상황에 맞으면 Claude가 먼저 한 줄로 제안하고, 실행은 사용자가 허락한 뒤에 합니다. 하고 싶은 일을 말로 직접 해도 됩니다.
-
 | 스킬 | 제안하는 상황 |
 |---|---|
 | [`setup`](guide/skills/setup/SKILL.md) | 설치 직후, 2주마다(모델과 버전 점검) |
 | [`brain`](guide/skills/brain/SKILL.md) | 새 프로젝트를 시작할 때 |
-| [`handoff`](guide/skills/handoff/SKILL.md) | 마무리할 때, 대화가 길어질 때, 계정과 컴퓨터를 바꿀 때 |
+| [`handoff`](guide/skills/handoff/SKILL.md) | 계정을 바꿀 때, 이어서 작업할 때, 동시에 작업할 때 |
 | [`unstick`](guide/skills/unstick/SKILL.md) | 막혔을 때 |
 | [`onboarding`](guide/skills/onboarding/SKILL.md) | 처음 쓸 때 |
 | [`weekly`](guide/skills/weekly/SKILL.md) | 도구를 찾을 때, 새 모델 이야기가 나올 때 |
