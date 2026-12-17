@@ -15,14 +15,16 @@
 새 대화에서 **"설정 시작"**이라고 입력합니다.
 
 ## 스킬
-| 스킬 | 부르는 말 | 하는 일 |
+부르는 말을 몰라도 됩니다. 상황에 맞으면 Claude가 먼저 한 줄로 제안하고, 실행은 허락받은 뒤에 합니다.
+
+| 스킬 | 이럴 때 먼저 제안합니다 | 직접 부르려면 |
 |---|---|---|
-| [`setup`](guide/skills/setup/SKILL.md) | "설정 시작" | 모델 나눠 쓰기, 프로젝트 시작 규칙, GitHub·휴대폰·계정·막힘 알림을 한 가지씩 확인받고 적용합니다. "모델 점검해 줘"로 새 모델과 새 버전을 확인합니다. |
-| [`project-brain`](guide/skills/project-brain/SKILL.md) | "프로젝트 시작" | 프로젝트별 위키(두뇌)를 만들고 자료를 정리·점검합니다. |
-| [`handoff`](guide/skills/handoff/SKILL.md) | `/handoff` | 계정이나 컴퓨터를 바꿀 때 `HANDOFF.md`로 작업을 이어 줍니다. |
-| [`unstick`](guide/skills/unstick/SKILL.md) | 막혔을 때 | 방법을 바꾸고, 맞는 스킬을 하나만 제안합니다. |
-| [`onboarding`](guide/skills/onboarding/SKILL.md) | "온보딩 시작" | 처음 30분 실습입니다. |
-| [`weekly-tools`](guide/skills/weekly-tools/SKILL.md) | "이번 주 정리해 줘" | GitHub 스킬 목록을 모아 정리하고, 모델·Claude Code 변경을 확인합니다. |
+| [`setup`](guide/skills/setup/SKILL.md) | 설치 직후, 그리고 2주마다(모델·버전 점검) | "설정 시작", "모델 점검해 줘" |
+| [`project-brain`](guide/skills/project-brain/SKILL.md) | 새 프로젝트를 시작할 때 | "프로젝트 시작" |
+| [`handoff`](guide/skills/handoff/SKILL.md) | 마무리할 때, 대화가 길어질 때, 계정·컴퓨터를 바꿀 때 | `/handoff` |
+| [`unstick`](guide/skills/unstick/SKILL.md) | 막혔을 때 | 막힘 알림이 대신 부릅니다. |
+| [`onboarding`](guide/skills/onboarding/SKILL.md) | 처음 쓸 때 | "온보딩 시작" |
+| [`weekly-tools`](guide/skills/weekly-tools/SKILL.md) | 도구를 찾을 때, 새 모델 이야기가 나올 때 | "이번 주 정리해 줘" |
 
 ## 작동 방식
 - **지식 분리:** 프로젝트 지식은 프로젝트별 브레인(`raw/` 원본, `wiki/` 정리본)에, 공통 교훈은 메인 브레인(`~/Annex`)에 둡니다.
@@ -38,6 +40,7 @@
 
 ## 원칙
 - 설정은 물어본 뒤에만 바꾸고, 고치기 전에 원본을 `.bak`으로 복사합니다.
+- 먼저 제안만 하고, 실행은 허락받은 뒤에 합니다. 대화를 시작할 때 나오는 안내(처음 한 번, 2주마다)는 설정 폴더에 빈 파일 `annex-quiet`을 만들면 끕니다. 안내는 설정 폴더에 빈 표시 파일 두 개를 만들 뿐입니다.
 - 외부 스킬은 자동으로 설치하지 않습니다. 내용을 읽고 알린 뒤 사용자가 정합니다.
 - 비밀번호, 키, 개인정보, 고객 자료는 올리지 않습니다.
 - macOS에서 만들고 시험했습니다.
