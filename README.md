@@ -25,6 +25,7 @@
 |---|---|---|
 | 바로 해 보고 싶은 사람 | "프로젝트 시작" | 브레인을 만들고 작업을 시작합니다. |
 | 이미 쓰고 있는 사람 | 내 프로젝트 폴더에서 "프로젝트 시작" | 기존 파일 곁에 브레인을 만듭니다. 설정은 물어본 뒤에만 바꿉니다. |
+| 내 컴퓨터를 세팅하고 싶은 사람 | "설정 시작" | 모델 나눠 쓰기 같은 설정을 한 가지씩 물어보고 대신 적용합니다. |
 | 배우고 싶은 사람 | "온보딩 시작" | 실습을 한 단계씩 함께 합니다. |
 
 ## 무엇이 달라지나
@@ -71,8 +72,9 @@ flowchart TD
 
 | 순서 | 도구 | 하는 일 | 먼저 필요한 것 |
 |---|---|---|---|
-| 1 | [`project-brain`](guide/skills/project-brain/SKILL.md) | 브레인 만들기, 자료 정리, 점검, 모델 나누기 | Claude Code |
-| 2 | [`handoff`](guide/skills/handoff/SKILL.md) | 계정을 바꾸기 전후에 작업 이어 주기 | git, GitHub 저장소 |
+| 1 | [`setup`](guide/skills/setup/SKILL.md) | 모델 나누기, 프로젝트 시작 규칙, GitHub·휴대폰·계정 설정 적용 | Claude Code |
+| 2 | [`project-brain`](guide/skills/project-brain/SKILL.md) | 브레인 만들기, 자료 정리, 점검 | Claude Code |
+| 3 | [`handoff`](guide/skills/handoff/SKILL.md) | 계정을 바꾸기 전후에 작업 이어 주기 | git, GitHub 저장소 |
 | 선택 | [`onboarding`](guide/skills/onboarding/SKILL.md) | 처음 쓰는 사람을 위한 실습 | Claude Code |
 | 선택 | [`weekly-tools`](guide/skills/weekly-tools/SKILL.md) | 새 스킬 목록 매주 모으기 | 파이썬 |
 
@@ -84,7 +86,7 @@ flowchart TD
 | 조언 | Opus | 시작 전과 끝내기 전의 검토 |
 | 보조 | Haiku | 찾기, 읽기, 반복 작업 |
 
-설정 방법은 [모델 나눠 쓰기](wiki/concepts/모델-설정.md)에 있습니다.
+"설정 시작"이라고 하면 Claude가 대신 적용합니다. 직접 하려면 [모델 나눠 쓰기](wiki/concepts/모델-설정.md)를 봅니다.
 
 ## 프로젝트에 맞는 스킬 제안
 - 프로젝트를 시작하면 GitHub에서 관련 스킬을 **한 번** 찾아 프로젝트 브레인에 적습니다.
@@ -106,6 +108,7 @@ flowchart TD
 - 파이썬이 필요합니다. 결과는 `~/Annex` 폴더에 저장합니다.
 
 ## 사람이 챙길 것
+- 설정은 물어본 뒤에만 바뀌고, 고치기 전에 원본을 `.bak`으로 복사해 둡니다.
 - 브레인은 적어야 쌓입니다. 작업이 끝나면 적었는지 확인합니다.
 - `handoff`는 직접 불러야 실행됩니다.
 - 기록은 낡을 수 있습니다. 가끔 "점검해 줘"로 실제 파일과 맞춥니다.
