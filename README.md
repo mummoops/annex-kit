@@ -75,6 +75,7 @@ flowchart TD
 | 1 | [`setup`](guide/skills/setup/SKILL.md) | 모델 나누기, 프로젝트 시작 규칙, GitHub·휴대폰·계정 설정 적용 | Claude Code |
 | 2 | [`project-brain`](guide/skills/project-brain/SKILL.md) | 브레인 만들기, 자료 정리, 점검 | Claude Code |
 | 3 | [`handoff`](guide/skills/handoff/SKILL.md) | 계정을 바꾸기 전후에 작업 이어 주기 | git, GitHub 저장소 |
+| 선택 | [`unstick`](guide/skills/unstick/SKILL.md) | 막혔을 때 방법을 바꾸고 맞는 스킬 하나 제안 | Claude Code |
 | 선택 | [`onboarding`](guide/skills/onboarding/SKILL.md) | 처음 쓰는 사람을 위한 실습 | Claude Code |
 | 선택 | [`weekly-tools`](guide/skills/weekly-tools/SKILL.md) | 새 스킬 목록 매주 모으기 | 파이썬 |
 
@@ -87,6 +88,19 @@ flowchart TD
 | 보조 | Haiku | 찾기, 읽기, 반복 작업 |
 
 "설정 시작"이라고 하면 Claude가 대신 적용합니다. 직접 하려면 [모델 나눠 쓰기](wiki/concepts/모델-설정.md)를 봅니다.
+
+## 막혔을 때 (선택)
+막히면 같은 시도를 되풀이하지 않고 방법을 바꾼 뒤, 그 순간에 맞는 스킬을 **하나만** 한 줄로 제안합니다.
+
+| 장치 | 하는 일 | 켜기 |
+|---|---|---|
+| 규칙 | 같은 시도가 두 번 실패하거나 같은 요청을 다시 하면 멈추고 `unstick` 스킬을 씁니다. | 프로젝트 `CLAUDE.md`에 자동으로 적힙니다. |
+| 막힘 알림 | 같은 오류 3번, 같은 파일 6번 수정, "안 돼·막혔어" 같은 말, 같은 요청 반복을 컴퓨터가 대신 세어 알립니다. | "설정 시작"의 8번 항목. 기본은 꺼져 있습니다. |
+
+- 알림은 10분에 한 번, 한 대화에 세 번까지입니다. 횟수와 잘게 쪼갠 조각 값만 나만 읽을 수 있는 임시 파일로 3일 두고, 인터넷으로 아무것도 보내지 않으며, 작업을 막지 않습니다.
+- 맥에서만 시험했습니다. 파이썬(`python3`)이 필요합니다. Windows에서는 아직 권하지 않습니다.
+- 알림이 와도 설치는 하지 않습니다. 사용자가 정합니다.
+- 제안할 목록은 "이번 주 정리해 줘" 뒤에 원할 때만 늘립니다(`wiki/concepts/막힘-스킬-목록.md`).
 
 ## 프로젝트에 맞는 스킬 제안
 - 프로젝트를 시작하면 GitHub에서 관련 스킬을 **한 번** 찾아 프로젝트 브레인에 적습니다.
