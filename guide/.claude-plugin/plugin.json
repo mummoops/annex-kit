@@ -1,7 +1,7 @@
 {
   "name": "annex",
-  "version": "1.0.1",
-  "description": "프로젝트 두뇌·설정·인수인계·막힘 대응을 상황에 맞춰 먼저 제안하는 플러그인 (macOS)",
+  "version": "1.0.2",
+  "description": "상황에 맞는 스킬을 먼저 제안하는 Claude Code 플러그인",
   "author": {
     "name": "mummoops"
   },

@@ -1,4 +1,4 @@
-# 매주 GitHub에서 Claude 스킬·플러그인 목록을 모아 raw/에 저장하고 순위 표를 만든다. (설치는 하지 않음)
+# 매주 GitHub에서 Claude 스킬과 플러그인 목록을 모아 raw/에 저장하고 순위 표를 만든다. (설치는 하지 않음)
 import json, urllib.request, urllib.parse, datetime, glob, os, re, time
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 for d in ("raw", "wiki/concepts"): os.makedirs(os.path.join(B, d), exist_ok=True)
