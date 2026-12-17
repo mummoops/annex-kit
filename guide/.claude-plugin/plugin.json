@@ -1,6 +1,6 @@
 {
   "name": "annex",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "프로젝트 두뇌·설정·인수인계·막힘 대응을 상황에 맞춰 먼저 제안하는 플러그인 (macOS)",
   "author": {
     "name": "mummoops"
